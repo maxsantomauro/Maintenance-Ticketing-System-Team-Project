@@ -37,7 +37,7 @@ Statuses, in order: `Submitted` → `Acknowledged` → `In Progress` → `Resolv
 
 ## Running it
 
-You need **Python 3.14** and **Git**. For a private local database you also need
+You need **Python 3.14** or higher and **Git**. For a private local database you also need
 **Docker Desktop**, plus either the Supabase CLI or Node.js (for `npx supabase`).
 
 ```
