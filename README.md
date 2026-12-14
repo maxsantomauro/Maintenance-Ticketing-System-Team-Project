@@ -30,7 +30,7 @@ Statuses, in order: `Submitted` → `Acknowledged` → `In Progress` → `Resolv
 
 ## Built with
 
-- **Python 3.14** and **Flask** (routes and back end), **Jinja2** (HTML templates)
+- **Python 3.14** or higher and **Flask** (routes and back end), **Jinja2** (HTML templates)
 - **Supabase** (hosted Postgres database and login)
 - **Render** (hosting; deploys automatically from `main`)
 - Plain HTML, CSS and JavaScript in the browser. No front end framework.
